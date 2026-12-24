@@ -6,6 +6,7 @@ Based in Kuching, Malaysia 🇲🇾
 ## Currently tinkering with
 
 - 🪐 **Planetarium**: a database engine in pure Go, at the design stage. Part PostgreSQL, part document store, mostly an excuse to learn how databases really work.
+- 🧠 **Open-weight models**: taking them apart to see what makes them tick, especially abliteration, which means finding the direction a model uses to refuse and editing it out of the weights.
 - 📈 **AI trading bot**: a design for a model-agnostic bot across stocks and crypto, where the AI makes the calls and the indicators only advise.
 - 🌙 **Night Watch**: rules for letting an AI look after servers overnight, with rollback guards and circuit breakers it can't talk its way past.
 - 💬 **AI companion architecture**: a design for [Project AIRI](https://github.com/moeru-ai/airi) where a second model quietly critiques her answers before she speaks.
@@ -45,4 +46,4 @@ Proxmox on ZFS, Docker Compose, self-hosted GitLab, Caddy, Supabase and Ollama. 
 
 ## Away from the terminal
 
-Gacha games, Battlefield 1, Ready or Not, food outings with friends, and visual novels I keep meaning to get back to.
+Gacha games (mainly Wuthering Waves), Battlefield 1, Ready or Not, food outings with friends, and visual novels I keep meaning to get back to.
